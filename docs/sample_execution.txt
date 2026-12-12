@@ -1,0 +1,56 @@
+MAIN APPLICATION OUTPUT
+
+
+========== INTELLIGENT COURIER PLANNER ==========
+Vehicle capacity: 25 kg
+
+1) PRIORITIZED PARCEL QUEUE
+PKG106: EastHub      deadline= 2.0h priority=5 weight=3kg value=75
+PKG103: SouthHub     deadline= 3.0h priority=5 weight=5kg value=100
+PKG101: NorthHub     deadline= 4.0h priority=5 weight=6kg value=90
+PKG105: CentralHub   deadline= 5.0h priority=4 weight=4kg value=80
+PKG108: SouthHub     deadline= 6.0h priority=3 weight=6kg value=65
+PKG102: EastHub      deadline= 8.0h priority=3 weight=8kg value=70
+PKG107: NorthHub     deadline=10.0h priority=1 weight=9kg value=40
+PKG104: WestHub      deadline=12.0h priority=2 weight=7kg value=50
+
+2) OPTIMAL PACKING PLAN (0/1 KNAPSACK)
+  + PKG106 -> EastHub (3kg, value 75)
+  + PKG103 -> SouthHub (5kg, value 100)
+  + PKG101 -> NorthHub (6kg, value 90)
+  + PKG105 -> CentralHub (4kg, value 80)
+  + PKG108 -> SouthHub (6kg, value 65)
+Selected 5/8 parcels | weight=24kg | value=410
+
+3) DELIVERY ROUTE
+Depot -> CentralHub -> EastHub -> NorthHub -> SouthHub -> Depot
+Estimated route distance: 26.0 km
+  Depot to CentralHub: Depot -> CentralHub (4.0 km)
+  CentralHub to EastHub: CentralHub -> EastHub (2.0 km)
+  EastHub to NorthHub: EastHub -> NorthHub (4.0 km)
+  NorthHub to SouthHub: NorthHub -> CentralHub -> SouthHub (8.0 km)
+  SouthHub to Depot: SouthHub -> Depot (8.0 km)
+
+Note: Nearest-neighbour is a heuristic approximation, not a guaranteed optimal TSP route.
+
+TEST OUTPUT
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_dijkstra_and_path (test_algorithms.AlgorithmTests.test_dijkstra_and_path) ... ok
+test_knapsack (test_algorithms.AlgorithmTests.test_knapsack) ... ok
+test_merge_sort (test_algorithms.AlgorithmTests.test_merge_sort) ... ok
+test_nearest_neighbour (test_algorithms.AlgorithmTests.test_nearest_neighbour) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
