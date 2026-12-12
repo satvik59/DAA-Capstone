@@ -1,0 +1,9 @@
+parcel_id,destination,weight,deadline_hours,priority,value
+PKG101,NorthHub,6,4,5,90
+PKG102,EastHub,8,8,3,70
+PKG103,SouthHub,5,3,5,100
+PKG104,WestHub,7,12,2,50
+PKG105,CentralHub,4,5,4,80
+PKG106,EastHub,3,2,5,75
+PKG107,NorthHub,9,10,1,40
+PKG108,SouthHub,6,6,3,65

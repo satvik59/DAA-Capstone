@@ -1,0 +1,15 @@
+source,destination,distance
+Depot,CentralHub,4
+Depot,NorthHub,7
+Depot,EastHub,6
+Depot,SouthHub,8
+Depot,WestHub,9
+CentralHub,NorthHub,3
+CentralHub,EastHub,2
+CentralHub,SouthHub,5
+CentralHub,WestHub,6
+NorthHub,EastHub,4
+NorthHub,WestHub,7
+EastHub,SouthHub,4
+EastHub,WestHub,5
+SouthHub,WestHub,3
